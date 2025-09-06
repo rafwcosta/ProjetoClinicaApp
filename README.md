@@ -1,0 +1,1 @@
+Projeto criado em Java, para agendamento e consultas de uma clínica médica, utilizando JavaFX
